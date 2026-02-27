@@ -1,0 +1,169 @@
+{
+  "project_name": "ZenWealth - Personal Finance SaaS",
+  "theme_strategy": "Archetype 1: Organic & Earthy (Trust, Growth, Calm) with a 'Premium Modern' twist",
+  "design_philosophy": {
+    "core_vibe": "Wealth as Wellness. Organized, calm, and growing.",
+    "visual_style": "Soft minimal, earthy tones, high-end typography, bento-grid layouts.",
+    "anti_patterns": [
+      "No generic 'SaaS Blue' primary buttons.",
+      "No standard 'Inter' font for headings.",
+      "No dense, spreadsheet-like data dumps without hierarchy.",
+      "No pure black (#000000) or pure white (#FFFFFF) backgrounds."
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Plus Jakarta Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "installation": {
+      "instructions": "Add these Google Fonts imports to index.css",
+      "import_url": "@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');"
+    },
+    "usage_rules": {
+      "headings": "Use 'font-heading' (Outfit). Weights: 600/700 for H1/H2, 500 for H3. Tracking: tight.",
+      "body": "Use 'font-body' (Plus Jakarta Sans). Weights: 400 regular, 500 medium for labels.",
+      "numbers": "Use 'font-mono' or 'font-body' with tabular-nums class for financial data alignment."
+    }
+  },
+  "colors": {
+    "palette": {
+      "light": {
+        "background": "hsl(40, 20%, 97%)",
+        "foreground": "hsl(60, 5%, 10%)",
+        "card": "hsl(0, 0%, 100%)",
+        "card_foreground": "hsl(60, 5%, 10%)",
+        "popover": "hsl(0, 0%, 100%)",
+        "popover_foreground": "hsl(60, 5%, 10%)",
+        "primary": "hsl(168, 35%, 27%)",
+        "primary_foreground": "hsl(0, 0%, 98%)",
+        "secondary": "hsl(36, 51%, 67%)",
+        "secondary_foreground": "hsl(60, 5%, 10%)",
+        "muted": "hsl(40, 20%, 92%)",
+        "muted_foreground": "hsl(25, 5%, 45%)",
+        "accent": "hsl(14, 77%, 61%)",
+        "accent_foreground": "hsl(0, 0%, 98%)",
+        "destructive": "hsl(0, 84%, 60%)",
+        "destructive_foreground": "hsl(0, 0%, 98%)",
+        "border": "hsl(40, 10%, 88%)",
+        "input": "hsl(40, 10%, 88%)",
+        "ring": "hsl(168, 35%, 27%)"
+      },
+      "dark": {
+        "background": "hsl(160, 10%, 5%)",
+        "foreground": "hsl(40, 10%, 94%)",
+        "card": "hsl(160, 8%, 9%)",
+        "card_foreground": "hsl(40, 10%, 94%)",
+        "popover": "hsl(160, 8%, 9%)",
+        "popover_foreground": "hsl(40, 10%, 94%)",
+        "primary": "hsl(168, 40%, 42%)",
+        "primary_foreground": "hsl(160, 10%, 5%)",
+        "secondary": "hsl(36, 40%, 55%)",
+        "secondary_foreground": "hsl(160, 10%, 5%)",
+        "muted": "hsl(160, 8%, 15%)",
+        "muted_foreground": "hsl(160, 5%, 60%)",
+        "accent": "hsl(14, 70%, 55%)",
+        "accent_foreground": "hsl(0, 0%, 98%)",
+        "destructive": "hsl(0, 62%, 30%)",
+        "destructive_foreground": "hsl(0, 0%, 98%)",
+        "border": "hsl(160, 8%, 15%)",
+        "input": "hsl(160, 8%, 15%)",
+        "ring": "hsl(168, 40%, 42%)"
+      }
+    },
+    "chart_colors": {
+      "light": {
+        "chart_1": "hsl(168, 35%, 27%)",
+        "chart_2": "hsl(36, 51%, 67%)",
+        "chart_3": "hsl(14, 77%, 61%)",
+        "chart_4": "hsl(173, 58%, 39%)",
+        "chart_5": "hsl(43, 74%, 66%)"
+      },
+      "dark": {
+        "chart_1": "hsl(168, 40%, 50%)",
+        "chart_2": "hsl(36, 51%, 60%)",
+        "chart_3": "hsl(14, 77%, 55%)",
+        "chart_4": "hsl(173, 58%, 45%)",
+        "chart_5": "hsl(43, 74%, 60%)"
+      }
+    }
+  },
+  "layout_strategy": {
+    "grid_system": "Bento Grid (Mode B for Dashboards, Mode A for Marketing)",
+    "container_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing_scale": {
+      "section_gap": "gap-8 md:gap-12",
+      "component_padding": "p-6 md:p-8",
+      "card_gap": "gap-4 md:gap-6"
+    },
+    "border_radius": "rounded-xl md:rounded-2xl"
+  },
+  "component_styling": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 font-medium transition-transform active:scale-95 shadow-lg shadow-primary/20",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-full px-6 py-6 font-medium transition-transform active:scale-95",
+      "outline": "border-2 border-primary text-primary hover:bg-primary/5 rounded-full px-6 py-6 font-medium transition-colors"
+    },
+    "cards": {
+      "dashboard": "bg-card text-card-foreground rounded-2xl border border-border/50 shadow-sm hover:shadow-md transition-shadow duration-300",
+      "feature": "bg-card/50 backdrop-blur-sm border border-border/50 rounded-2xl p-8 hover:bg-card/80 transition-all duration-300 hover:-translate-y-1"
+    },
+    "inputs": {
+      "style": "h-12 rounded-xl bg-input/30 border-transparent focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/70 dark:bg-black/60 border border-white/20 shadow-sm",
+    "gradients": "No full background gradients. Use subtle mesh gradients in 'accent' areas or hero backgrounds.",
+    "textures": "Use noise overlay on the landing page hero for an 'organic' feel.",
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px or 2px. Rounded line joins."
+    }
+  },
+  "image_assets": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1624116225918-48f7dfd8abef?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwb2ZmaWNlJTIwZGVzayUyMHBsYW50JTIwc3VubGlnaHR8ZW58MHx8fHwxNzcyMjE0NTY4fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Minimalist organized desk with plants",
+      "usage": "Landing Page Hero (Right side or Background with overlay)"
+    },
+    "user_persona": {
+      "url": "https://images.unsplash.com/photo-1680339566629-3c1360364f31?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxoYXBweSUyMHBlcnNvbiUyMGxvb2tpbmclMjBhdCUyMHBob25lJTIwZmluYW5jaWFsJTIwZnJlZWRvbXxlbnwwfHx8fDE3NzIyMTQ1Njl8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Man checking finances on phone",
+      "usage": "Testimonials or 'Mobile Access' feature section"
+    },
+    "success_moment": {
+      "url": "https://images.unsplash.com/photo-1770871820934-daf713c304af?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHBlcnNvbiUyMGxvb2tpbmclMjBhdCUyMHBob25lJTIwZmluYW5jaWFsJTIwZnJlZWRvbXxlbnwwfHx8fDE3NzIyMTQ1Njl8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Woman celebrating financial success",
+      "usage": "Success metrics or Call to Action section"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. UPDATE THEME: Replace content in /app/frontend/src/index.css with the CSS variables provided in 'colors'.",
+    "2. FONTS: Add the Google Fonts import to the top of index.css and update tailwind.config.js to include 'font-heading', 'font-body', 'font-mono'.",
+    "3. LANDING PAGE: Build a Landing Page that focuses on 'Financial Wellness'. Use the 'Bento Grid Mode A' for the features section. Hero section should use the 'hero_background' image.",
+    "4. DASHBOARD: Use 'Bento Grid Mode B' (High Density). Use Shadcn Cards but with 'rounded-2xl' and soft shadows.",
+    "5. CHARTS: Use Recharts (via Shadcn Chart) with the custom color palette provided.",
+    "6. COMPONENTS: Customize Shadcn components. Do not use default 'radius' variable only; manually enforce 'rounded-xl' or 'rounded-2xl' for larger containers.",
+    "7. EXPORTS: Ensure all components use Named Exports."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Components MUST use named exports",
+    "Use sonner for toasts"
+  ]
+}
